@@ -1,13 +1,14 @@
 
 {
     "services": {
-    "client": {
-      "root": "Client",
-      "framework": "vite"
+      "client": {
+        "root": "Client",
+        "framework": "vite"
     },
     "server": {
       "root": "Server",
-      "framework": "express"
+      "framework": "express",
+      "entrypoint": "server.js"
     }
   },
   "rewrites": [
