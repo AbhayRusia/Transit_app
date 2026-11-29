@@ -7,7 +7,7 @@ import MapCanvas from './components/MapCanvas';
 import { useBottomSheet } from './hooks/useBottomSheet';
 import { GEO } from './lib/data';
 
-const API = 'http://localhost:5050/api/routes';
+const API = '/api/routes';
 const DEMOS = [['Durg Indira Market', 'Raipur Shankar Nagar'], ['Punjabi Bagh Delhi', 'Noida Sector 75']];
 const GLASS = 'border border-white/70 bg-white/75 shadow-2xl shadow-slate-900/10 backdrop-blur-2xl dark:border-white/10 dark:bg-slate-900/75';
 
@@ -34,7 +34,7 @@ export default function App() {
       if (!res.ok) { setResults(null); setError(data.error); }
       else { setResults(data); setActive('Best Overall'); setOpen(false); sheet.setH(Math.round(window.innerHeight * 0.62)); }
     } catch {
-      setError('Cannot reach the server. Start the backend on port 5050.');
+      setError('Cannot reach the server. Please try again.');
     }
     setLoading(false);
   };

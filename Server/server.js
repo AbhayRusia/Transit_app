@@ -145,5 +145,8 @@ app.post('/api/routes', (req, res) => {
   res.json(routeDatabase[key]);
 });
 
-const PORT = 5050;
-app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
+const PORT = process.env.PORT || 5050;
+
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
+});
